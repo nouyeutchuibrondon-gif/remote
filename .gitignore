@@ -1,0 +1,23 @@
+# Python
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Flask session files
+backend/flask_session/
+frontend/flask_session/
+flask_session/
+
+# Instance DBs
+instance/remote_door_lock.db
+backend/remote_door_lock.db
+
+# Node
+frontend/node_modules/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
